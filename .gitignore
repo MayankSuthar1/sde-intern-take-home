@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Agent / assistant instructions & scratch files
+AGENTS.md
+docs/agents/
+docs/app_main_error_docs.patch
+.scratch/
+.agents/
+.claude/
+.gemini/
