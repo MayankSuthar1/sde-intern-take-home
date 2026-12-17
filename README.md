@@ -2,9 +2,22 @@
 
 HTTP service exposing `GET /tools`, `POST /reset`, and `POST /tools/<tool_name>` with centralized role-based authorization, normalized data loading, and policy-enforced actions.
 
+## Setup
+
+Requires Python 3.12–3.13 and `uv`.
+
+```bash
+# Create and activate a virtual environment (uses .python-version)
+uv venv
+source .venv/bin/activate  # Windows: .venv\Scripts\activate
+
+# Install runtime and dev dependencies from uv.lock
+uv sync
+```
+
 ## Running & Testing
 
-Requires Python 3.12–3.13 and `uv`. Dependencies install automatically via `uv run`:
+Run commands directly in the activated `.venv`, or via `uv run` (which creates `.venv` and installs dependencies automatically):
 
 ```bash
 # Start the HTTP service (port 8000)
